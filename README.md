@@ -1,0 +1,2 @@
+# Demonstrative-Model---Newcastle-Swing-Bridge-UK-
+Designed and constructed a scaled demonstrative model of the Newcastle Swing Bridge to showcase its structural design and mechanical operation principles. The model highlighted the bridge’s rotating mechanism, engineering design, and significance in movable bridge systems, enhancing understanding of structural dynamics and engineering application.
